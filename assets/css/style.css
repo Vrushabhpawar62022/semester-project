@@ -1,0 +1,337 @@
+/* assets/css/style.css - Solid Premium Dark Theme */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+body.dark-theme, body {
+    font-family: 'Outfit', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #f8fafc;
+    background-color: #0f172a !important; /* Solid Slate 900 */
+    background-image: none !important;
+}
+
+.container {
+    flex: 1;
+}
+
+/* Premium Header / Navbar */
+.navbar {
+    background-color: #0f172a !important;
+    border-bottom: 1px solid #334155;
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: #f8fafc !important;
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    margin: 0 0.2rem;
+}
+.nav-link:hover, .nav-link:focus {
+    color: #ffffff !important;
+    background-color: #1e293b;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    border-radius: 12px;
+    padding: 0.5rem;
+}
+.dropdown-item {
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    color: #cbd5e1;
+}
+.dropdown-item:hover, .dropdown-item:focus {
+    background-color: #334155;
+    color: #ffffff;
+}
+.dropdown-divider {
+    border-top-color: #334155;
+}
+
+/* Solid Modern Cards */
+.modern-card, .card {
+    background-color: #1e293b !important; /* Slate 800 */
+    border: 1px solid #334155 !important; /* Slate 700 */
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    color: #f8fafc;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modern-card:hover, .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.4);
+}
+
+/* Fix Card Text Colors */
+.card-title, .card-text, h1, h2, h3, h4, h5, h6 {
+    color: #f8fafc !important;
+}
+.text-muted, .card-body h6.text-muted {
+    color: #94a3b8 !important; /* Slate 400 */
+}
+.text-white, .text-white * {
+    color: #ffffff !important;
+}
+
+/* Top Hero Card */
+.hero-card {
+    background: linear-gradient(135deg, #2563eb, #4f46e5) !important;
+    border: none !important;
+}
+.hero-card .text-muted {
+    color: #e0e7ff !important;
+}
+
+/* Stat Cards */
+.stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.9;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #3b82f6;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    color: #fff;
+    transition: all 0.2s ease;
+}
+.btn-primary:hover {
+    background-color: #2563eb;
+    color: #fff;
+}
+.btn-light {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-weight: 600;
+}
+.btn-light:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Forms */
+.form-control, .form-select {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #f8fafc;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+}
+.form-control:focus, .form-select:focus {
+    background-color: #0f172a;
+    border-color: #3b82f6;
+    color: #f8fafc;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+}
+.form-label {
+    color: #cbd5e1;
+    font-weight: 500;
+}
+
+/* Lists and Footers */
+.list-group-item {
+    background-color: transparent !important;
+    border-color: #334155 !important;
+    color: #cbd5e1;
+    padding: 1rem 1.25rem;
+}
+.card-footer {
+    background-color: #0f172a !important; /* Slightly darker than card body */
+    border-top: 1px solid #334155 !important;
+    border-radius: 0 0 16px 16px !important;
+}
+.card-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid #334155 !important;
+    padding: 1.25rem;
+}
+
+/* Badges & Links */
+.text-success { color: #34d399 !important; }
+.text-danger { color: #f87171 !important; }
+.text-warning { color: #fbbf24 !important; }
+.text-info { color: #38bdf8 !important; }
+a { color: #60a5fa; transition: color 0.2s; }
+a:hover { color: #93c5fd; }
+.text-dark { color: #f8fafc !important; } /* Override text-dark to light in dark theme */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background-color: #0f172a; }
+::-webkit-scrollbar-thumb { background-color: #334155; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background-color: #475569; }
+
+footer {
+    background-color: #0f172a !important;
+    border-top: 1px solid #334155;
+    color: #94a3b8 !important;
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+/* --- Global Bootstrap Overrides for Dark Theme --- */
+
+/* Overrides for backgrounds */
+body.dark-theme .bg-light,
+body.dark-theme .bg-white,
+body.dark-theme .card-header.bg-white,
+body.dark-theme .card-footer.bg-white {
+    background-color: #1e293b !important; /* Make them match dark cards instead of white */
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+}
+
+body.dark-theme .card-body.bg-light,
+body.dark-theme .card-body.bg-white {
+    background-color: transparent !important;
+}
+
+/* Overrides for borders */
+body.dark-theme .border, 
+body.dark-theme .border-top,
+body.dark-theme .border-bottom,
+body.dark-theme .border-start,
+body.dark-theme .border-end {
+    border-color: #334155 !important;
+}
+
+/* Overrides for text */
+body.dark-theme .text-dark {
+    color: #f8fafc !important;
+}
+body.dark-theme .text-muted {
+    color: #94a3b8 !important;
+}
+
+/* Overrides for Modals */
+body.dark-theme .modal-content {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #f8fafc;
+}
+body.dark-theme .modal-header,
+body.dark-theme .modal-footer {
+    border-color: #334155;
+}
+body.dark-theme .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Overrides for Tables */
+body.dark-theme .table {
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+    --bs-table-color: #f8fafc;
+    --bs-table-striped-color: #f8fafc;
+    --bs-table-active-color: #f8fafc;
+    --bs-table-hover-color: #f8fafc;
+}
+body.dark-theme .table-hover tbody tr:hover,
+body.dark-theme .table-hover tbody tr:hover td,
+body.dark-theme .table-hover tbody tr:hover th {
+    background-color: #334155 !important;
+    color: #ffffff !important;
+}
+body.dark-theme .table-light,
+body.dark-theme .table thead th,
+body.dark-theme .table-light th,
+body.dark-theme .table-light td {
+    background-color: #0f172a !important;
+    color: #cbd5e1 !important;
+    border-bottom-color: #475569 !important;
+}
+body.dark-theme td, 
+body.dark-theme th,
+body.dark-theme .table > :not(caption) > * > * {
+    border-color: #334155 !important;
+    background-color: transparent !important;
+    color: #f8fafc !important;
+}
+
+/* Overrides for Accordions */
+body.dark-theme .accordion-item {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+}
+body.dark-theme .accordion-button {
+    background-color: #1e293b;
+    color: #f8fafc;
+}
+body.dark-theme .accordion-button:not(.collapsed) {
+    background-color: #334155;
+    color: #60a5fa;
+}
+body.dark-theme .accordion-button::after {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+body.dark-theme .accordion-body.bg-light {
+    background-color: transparent !important;
+}
+
+/* Overrides for Chatbot */
+body.dark-theme .chat-container.bg-light {
+    background-color: #0f172a !important; /* Make chat background very dark */
+    border-color: #334155 !important;
+}
+body.dark-theme .message-content.bg-white {
+    background-color: #1e293b !important; /* Assistant bubble lighter */
+    border-color: #334155 !important;
+}
+
+/* Overrides for Form Inputs */
+body.dark-theme .form-control,
+body.dark-theme .form-select {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #f8fafc;
+}
+body.dark-theme .form-control:focus,
+body.dark-theme .form-select:focus {
+    background-color: #0f172a;
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 0.25rem rgba(96, 165, 250, 0.25);
+    color: #f8fafc;
+}
+body.dark-theme .input-group-text {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #cbd5e1;
+}
+
+/* Overrides for Dropdowns */
+body.dark-theme .dropdown-menu {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+body.dark-theme .dropdown-item {
+    color: #f8fafc;
+}
+body.dark-theme .dropdown-item:hover,
+body.dark-theme .dropdown-item:focus {
+    background-color: #334155;
+    color: #ffffff;
+}
+body.dark-theme .dropdown-divider {
+    border-top-color: #334155;
+}
